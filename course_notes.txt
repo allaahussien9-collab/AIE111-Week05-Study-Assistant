@@ -1,0 +1,5 @@
+Normalization converts weights into a probability distribution. Divide each weight by the sum of all weights. For example, weights of 0.12 and 0.08 become 0.60 and 0.40.
+
+Marginalization removes an unobserved variable by summing over all its possible values. In the dental example, we sum over Catch = True and Catch = False when Catch is unobserved.
+
+A Bayesian network represents variables as nodes in a directed acyclic graph. Each variable has a probability distribution conditioned on its parents. A node without parents has a prior distribution.
